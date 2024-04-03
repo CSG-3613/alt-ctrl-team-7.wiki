@@ -1,20 +1,30 @@
-Game Overview: Title, Platform, Genre, Rating, Target Market
-High Concept: game vision and x-statement
+Game Overview: 
+Title: Flappy Fly
+Platform: Windows
+Genre: Alt Ctrl endless runner
+Rating: E
+Target Market: Children and teenagers
+High Concept: game vision and x-statement: You are a bird. Fly, avoid obstacles, survive!
 
 Game Features – Alt + Ctrl
-Highlight the Alt+Ctrl feature
-What is it
-How will it work
-What game mechanic is it implementing
+Highlight the Alt+Ctrl feature: 
+What is it: Flapping your arms to fly in-game, 
+How will it work: The harder you flap the higher you fly, lean left and right to turn
+What game mechanic is it implementing: Controls, immersion, movement
 
 Game Objective:
-What is the main game objective (limit the amount of objectives with this simple game.)
-Player’s Role
+What is the main game objective (limit the amount of objectives with this simple game.): Don't crash into obstacle and die
+Player’s Role: Control a bird and steer it through the setting
 
 Player Experience
-What is the overall tone of the game
+What is the overall tone of the game: Lighthearted
 Look and feel (provide some reference images, keep it simple)
-What is the narrative
+![image](https://github.com/CSG-3613/alt-ctrl-team-7/assets/122418347/7fdd25ae-b654-4e1e-9ab7-6a8c54467ca3)
+
+What is the narrative: You are a bird. Fly. Navigate the changing landscape and survive.
 
 Game Team
 Identify each member of your game design team, their roles, and project responsibilities
+Haiying: Sound
+Ryan
+William
