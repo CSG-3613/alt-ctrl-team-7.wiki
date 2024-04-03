@@ -24,8 +24,21 @@ Look and feel (provide some reference images, keep it simple)
 What is the narrative: You are a bird. Fly. Navigate the changing landscape and survive.
 
 Game Team
+
 Identify each member of your game design team, their roles, and project responsibilities
-Haiying: Sound
-Ryan
-William: Modeling
+
+Game design team:
+
+Haiying Zeng: Sound, Game programming
+
+Ryan Pederson: Game programming
+
+William Gulick: Modeling, Game programming
+
 Toy Design team: Controller Design
+
+Jacob Peerson
+
+Vincent Ume-Ezeoke
+
+Carter Reed
