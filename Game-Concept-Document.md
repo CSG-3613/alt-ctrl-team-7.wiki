@@ -27,4 +27,5 @@ Game Team
 Identify each member of your game design team, their roles, and project responsibilities
 Haiying: Sound
 Ryan
-William
+William: Modeling
+Toy Design team: Controller Design
