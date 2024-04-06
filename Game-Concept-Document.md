@@ -12,6 +12,8 @@ What is it: Flapping your arms to fly in-game,
 How will it work: The harder you flap the higher you fly, lean left and right to turn
 What game mechanic is it implementing: Controls, immersion, movement
 
+Coins, Speedup, 
+
 # Game Objective:
 What is the main game objective (limit the amount of objectives with this simple game.): Don't crash into obstacle and die
 Player’s Role: Control a bird and steer it through the setting
