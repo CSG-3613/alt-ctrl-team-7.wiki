@@ -1,9 +1,9 @@
 # Game Overview: 
-Title: Space Flight
-Platform: Windows
-Genre: Alt Ctrl endless runner
-Rating: E
-Target Market: Children and teenagers
+Title: Space Flight  
+Platform: Windows  
+Genre: Alt Ctrl endless runner  
+Rating: E  
+Target Market: Children and teenagers  
 High Concept: game vision and x-statement: You are piloting a spaceship. Fly, avoid obstacles, survive!
 
 # Game Features – Alt + Ctrl
