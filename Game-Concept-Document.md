@@ -1,22 +1,22 @@
 # Game Overview: 
-Title: Flappy Fly
+Title: Space Flight
 Platform: Windows
 Genre: Alt Ctrl endless runner
 Rating: E
 Target Market: Children and teenagers
-High Concept: game vision and x-statement: You are a bird. Fly, avoid obstacles, survive!
+High Concept: game vision and x-statement: You are piloting a spaceship. Fly, avoid obstacles, survive!
 
 # Game Features – Alt + Ctrl
 Highlight the Alt+Ctrl feature: 
-What is it: Flapping your arms to fly in-game, 
-How will it work: The harder you flap the higher you fly, lean left and right to turn
+What is it: Pedals to change directions, crank to fly
+How will it work: The faster you crank the higher you fly, pedal left and right to turn
 What game mechanic is it implementing: Controls, immersion, movement
 
 Coins, Speedup, multi-altitude obstacles
 
 # Game Objective:
 What is the main game objective (limit the amount of objectives with this simple game.): Don't crash into obstacle and die
-Player’s Role: Control a bird and steer it through the setting
+Player’s Role: Control a spaceship and steer it through the setting
 
 # Player Experience
 What is the overall tone of the game: Lighthearted
@@ -26,7 +26,7 @@ Look and feel (provide some reference images, keep it simple)
 
 
 # What is the narrative: 
-You are a bird. Fly. Navigate the changing landscape and survive.
+You are piloting a spaceship. Fly. Navigate the changing landscape and survive.
 
 # Game Team
 
