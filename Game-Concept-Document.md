@@ -22,6 +22,8 @@ Player’s Role: Control a bird and steer it through the setting
 What is the overall tone of the game: Lighthearted
 Look and feel (provide some reference images, keep it simple)
 ![image](https://github.com/CSG-3613/alt-ctrl-team-7/assets/122418347/7fdd25ae-b654-4e1e-9ab7-6a8c54467ca3)
+![image](https://github.com/CSG-3613/alt-ctrl-team-7/assets/122418347/7fe1cd50-a50d-4903-94e9-3031df51b367)
+
 
 # What is the narrative: 
 You are a bird. Fly. Navigate the changing landscape and survive.
