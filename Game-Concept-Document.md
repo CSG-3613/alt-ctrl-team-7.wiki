@@ -26,7 +26,7 @@ Look and feel (provide some reference images, keep it simple)
 
 
 # What is the narrative:   
-You are piloting a spaceship. Fly. Navigate the changing landscape and survive.  
+You are piloting a spaceship through low orbit/hangars. Our goal is to fly, navigate the changing landscape, and survive.  
 
 # Game Team  
 
