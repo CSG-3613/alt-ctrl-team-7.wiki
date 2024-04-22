@@ -4,7 +4,7 @@ Platform: Windows
 Genre: Alt Ctrl endless runner  
 Rating: E  
 Target Market: Children and teenagers  
-High Concept: game vision and x-statement: You are piloting a spaceship. Fly, avoid obstacles, survive!
+High Concept: game vision and x-statement: Become the best pilot this galaxy has seen. Fly, avoid obstacles, survive!
 
 # Game Features – Alt + Ctrl
 Highlight the Alt+Ctrl feature:   
